@@ -1,1 +1,15 @@
 node_modules/
+
+# Secrets and credentials
+openclaw.json
+openclaw.json.bak*
+identity/
+exec-approvals.json
+devices/
+agents/main/agent/models.json
+agents/main/sessions/*.jsonl
+
+# Runtime state
+update-check.json
+feishu/dedup/
+logs/
