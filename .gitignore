@@ -13,3 +13,6 @@ agents/main/sessions/*.jsonl
 update-check.json
 feishu/dedup/
 logs/
+
+# IDE
+.idea/
