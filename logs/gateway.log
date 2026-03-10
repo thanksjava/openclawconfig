@@ -1,0 +1,310 @@
+2026-03-09T15:21:08.687+08:00 [canvas] host mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/chenzhijie/.openclaw/canvas)
+2026-03-09T15:21:08.840+08:00 [heartbeat] started
+2026-03-09T15:21:08.844+08:00 [health-monitor] started (interval: 300s, startup-grace: 60s, channel-connect-grace: 120s)
+2026-03-09T15:21:08.849+08:00 [gateway] agent model: claude-opus-4-5/claude-opus-4.5
+2026-03-09T15:21:08.851+08:00 [gateway] listening on ws://127.0.0.1:18789, ws://[::1]:18789 (PID 55032)
+2026-03-09T15:21:08.855+08:00 [gateway] log file: /tmp/openclaw/openclaw-2026-03-09.log
+2026-03-09T15:21:08.934+08:00 [browser/server] Browser control listening on http://127.0.0.1:18791/ (auth=token)
+2026-03-09T15:21:10.158+08:00 [hooks:loader] Registered hook: boot-md -> gateway:startup
+2026-03-09T15:21:10.197+08:00 [hooks:loader] Registered hook: bootstrap-extra-files -> agent:bootstrap
+2026-03-09T15:21:10.263+08:00 [hooks:loader] Registered hook: command-logger -> command
+2026-03-09T15:21:10.375+08:00 [hooks:loader] Registered hook: session-memory -> command:new, command:reset
+2026-03-09T15:21:10.379+08:00 [hooks] loaded 4 internal hook handlers
+2026-03-09T15:21:10.639+08:00 [gateway] device pairing auto-approved device=50559ee9dd0717f49032d60cbf01e628867e970350866bd409ddef4d0705dbf9 role=operator
+2026-03-09T15:21:10.645+08:00 [ws] webchat connected conn=09070b0b-5efe-420c-be0b-f865334cfc1e remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T15:22:05.853+08:00 [ws] ⇄ res ✓ skills.status 351ms conn=09070b0b…fc1e id=0d90c198…660a
+2026-03-09T15:22:11.658+08:00 [ws] ⇄ res ✓ config.schema 1458ms conn=09070b0b…fc1e id=906cb8fb…949d
+2026-03-09T15:22:12.742+08:00 [ws] ⇄ res ✓ config.get 54ms conn=09070b0b…fc1e id=9bb56925…d331
+2026-03-09T15:22:42.706+08:00 [ws] ⇄ res ✓ config.get 63ms conn=09070b0b…fc1e id=510880ff…254e
+2026-03-09T15:28:42.996+08:00 [ws] ⇄ res ✓ config.get 95ms conn=09070b0b…fc1e id=a3f0d2ac…762a
+2026-03-09T15:28:43.002+08:00 [ws] ⇄ res ✓ channels.status 125ms conn=09070b0b…fc1e id=28a065e7…9f95
+2026-03-09T15:40:36.437+08:00 [gateway] device pairing auto-approved device=39981cba03068499201031372988cdcca39a9d4687f685eacaac945f3bff3a8b role=operator
+2026-03-09T16:00:28.553+08:00 [reload] config change detected; evaluating reload (meta.lastTouchedAt, wizard.lastRunAt, wizard.lastRunCommand, channels)
+2026-03-09T16:00:28.570+08:00 [gateway] signal SIGUSR1 received
+2026-03-09T16:00:28.573+08:00 [gateway] received SIGUSR1; restarting
+2026-03-09T16:00:28.581+08:00 [gmail-watcher] gmail watcher stopped
+2026-03-09T16:00:28.591+08:00 [ws] webchat disconnected code=1012 reason=service restart conn=09070b0b-5efe-420c-be0b-f865334cfc1e
+2026-03-09T16:00:30.823+08:00 [gateway] signal SIGTERM received
+2026-03-09T16:00:30.825+08:00 [gateway] received SIGTERM during shutdown; ignoring
+2026-03-09T16:00:30.911+08:00 [canvas] host mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/chenzhijie/.openclaw/canvas)
+2026-03-09T16:00:30.919+08:00 [heartbeat] started
+2026-03-09T16:00:30.921+08:00 [health-monitor] started (interval: 300s, startup-grace: 60s, channel-connect-grace: 120s)
+2026-03-09T16:00:30.924+08:00 [gateway] agent model: claude-opus-4-5/claude-opus-4.5
+2026-03-09T16:00:30.926+08:00 [gateway] listening on ws://127.0.0.1:18789, ws://[::1]:18789 (PID 55032)
+2026-03-09T16:00:30.930+08:00 [gateway] log file: /tmp/openclaw/openclaw-2026-03-09.log
+2026-03-09T16:00:30.955+08:00 [info]: [ 'client ready' ]
+2026-03-09T16:00:31.007+08:00 [browser/server] Browser control listening on http://127.0.0.1:18791/ (auth=token)
+2026-03-09T16:00:31.027+08:00 [hooks:loader] Registered hook: boot-md -> gateway:startup
+2026-03-09T16:00:31.031+08:00 [hooks:loader] Registered hook: bootstrap-extra-files -> agent:bootstrap
+2026-03-09T16:00:31.036+08:00 [hooks:loader] Registered hook: command-logger -> command
+2026-03-09T16:00:31.040+08:00 [hooks:loader] Registered hook: session-memory -> command:new, command:reset
+2026-03-09T16:00:31.044+08:00 [hooks] loaded 4 internal hook handlers
+2026-03-09T16:00:31.059+08:00 [feishu] starting feishu[default] (mode: websocket)
+2026-03-09T16:00:31.396+08:00 [feishu] feishu[default]: bot open_id resolved: ou_79e386a69b8ee7726bca646be5fd2fae
+2026-03-09T16:00:31.399+08:00 [info]: [ 'event-dispatch is ready' ]
+2026-03-09T16:00:31.404+08:00 [feishu] feishu[default]: starting WebSocket connection...
+2026-03-09T16:00:31.406+08:00 [info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+2026-03-09T16:00:31.411+08:00 [feishu] feishu[default]: WebSocket client started
+2026-03-09T16:00:31.737+08:00 [info]: [ '[ws]', 'ws client ready' ]
+2026-03-09T16:00:32.051+08:00 [ws] webchat connected conn=b812e051-b235-4df0-a3ae-0063ed7a2069 remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T16:00:43.766+08:00 [gateway] feishu_doc: Registered feishu_doc, feishu_app_scopes
+2026-03-09T16:00:43.768+08:00 [gateway] feishu_chat: Registered feishu_chat tool
+2026-03-09T16:00:43.770+08:00 [gateway] feishu_wiki: Registered feishu_wiki tool
+2026-03-09T16:00:43.772+08:00 [gateway] feishu_drive: Registered feishu_drive tool
+2026-03-09T16:00:43.776+08:00 [gateway] feishu_bitable: Registered bitable tools
+2026-03-09T16:00:43.804+08:00 [canvas] host mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/chenzhijie/.openclaw/canvas)
+2026-03-09T16:00:43.928+08:00 [heartbeat] started
+2026-03-09T16:00:43.936+08:00 [health-monitor] started (interval: 300s, startup-grace: 60s, channel-connect-grace: 120s)
+2026-03-09T16:00:43.940+08:00 [gateway] agent model: claude-opus-4-5/claude-opus-4.5
+2026-03-09T16:00:43.943+08:00 [gateway] listening on ws://127.0.0.1:18789, ws://[::1]:18789 (PID 62520)
+2026-03-09T16:00:43.946+08:00 [gateway] log file: /tmp/openclaw/openclaw-2026-03-09.log
+2026-03-09T16:00:43.968+08:00 [info]: [ 'client ready' ]
+2026-03-09T16:00:44.097+08:00 [browser/server] Browser control listening on http://127.0.0.1:18791/ (auth=token)
+2026-03-09T16:00:44.728+08:00 [hooks:loader] Registered hook: boot-md -> gateway:startup
+2026-03-09T16:00:44.756+08:00 [hooks:loader] Registered hook: bootstrap-extra-files -> agent:bootstrap
+2026-03-09T16:00:44.784+08:00 [hooks:loader] Registered hook: command-logger -> command
+2026-03-09T16:00:44.801+08:00 [hooks:loader] Registered hook: session-memory -> command:new, command:reset
+2026-03-09T16:00:44.804+08:00 [hooks] loaded 4 internal hook handlers
+2026-03-09T16:00:44.819+08:00 [feishu] starting feishu[default] (mode: websocket)
+2026-03-09T16:00:44.827+08:00 [ws] webchat connected conn=981c5211-5121-4bf7-b96c-46480f3a189f remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T16:00:45.093+08:00 [ws] ⇄ res ✓ health 244ms conn=981c5211…189f id=cace43a4…130f
+2026-03-09T16:00:45.161+08:00 [feishu] feishu[default]: bot open_id resolved: ou_79e386a69b8ee7726bca646be5fd2fae
+2026-03-09T16:00:45.163+08:00 [info]: [ 'event-dispatch is ready' ]
+2026-03-09T16:00:45.168+08:00 [feishu] feishu[default]: starting WebSocket connection...
+2026-03-09T16:00:45.171+08:00 [info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+2026-03-09T16:00:45.176+08:00 [feishu] feishu[default]: WebSocket client started
+2026-03-09T16:00:45.456+08:00 [info]: [ '[ws]', 'ws client ready' ]
+2026-03-09T16:07:07.709+08:00 [gateway] signal SIGTERM received
+2026-03-09T16:07:07.712+08:00 [gateway] received SIGTERM; shutting down
+2026-03-09T16:07:07.750+08:00 [feishu] feishu[default]: abort signal received, stopping
+2026-03-09T16:07:07.754+08:00 [gmail-watcher] gmail watcher stopped
+2026-03-09T16:07:07.760+08:00 [ws] webchat disconnected code=1012 reason=service restart conn=981c5211-5121-4bf7-b96c-46480f3a189f
+2026-03-09T16:07:18.155+08:00 [gateway] feishu_doc: Registered feishu_doc, feishu_app_scopes
+2026-03-09T16:07:18.158+08:00 [gateway] feishu_chat: Registered feishu_chat tool
+2026-03-09T16:07:18.160+08:00 [gateway] feishu_wiki: Registered feishu_wiki tool
+2026-03-09T16:07:18.162+08:00 [gateway] feishu_drive: Registered feishu_drive tool
+2026-03-09T16:07:18.165+08:00 [gateway] feishu_bitable: Registered bitable tools
+2026-03-09T16:07:18.197+08:00 [canvas] host mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/chenzhijie/.openclaw/canvas)
+2026-03-09T16:07:18.319+08:00 [heartbeat] started
+2026-03-09T16:07:18.338+08:00 [health-monitor] started (interval: 300s, startup-grace: 60s, channel-connect-grace: 120s)
+2026-03-09T16:07:18.343+08:00 [gateway] agent model: claude-opus-4-5/claude-opus-4.5
+2026-03-09T16:07:18.346+08:00 [gateway] listening on ws://127.0.0.1:18789, ws://[::1]:18789 (PID 64021)
+2026-03-09T16:07:18.349+08:00 [gateway] log file: /tmp/openclaw/openclaw-2026-03-09.log
+2026-03-09T16:07:18.371+08:00 [info]: [ 'client ready' ]
+2026-03-09T16:07:18.540+08:00 [browser/server] Browser control listening on http://127.0.0.1:18791/ (auth=token)
+2026-03-09T16:07:19.358+08:00 [hooks:loader] Registered hook: boot-md -> gateway:startup
+2026-03-09T16:07:19.378+08:00 [hooks:loader] Registered hook: bootstrap-extra-files -> agent:bootstrap
+2026-03-09T16:07:19.408+08:00 [hooks:loader] Registered hook: command-logger -> command
+2026-03-09T16:07:19.424+08:00 [hooks:loader] Registered hook: session-memory -> command:new, command:reset
+2026-03-09T16:07:19.427+08:00 [hooks] loaded 4 internal hook handlers
+2026-03-09T16:07:19.443+08:00 [feishu] starting feishu[default] (mode: websocket)
+2026-03-09T16:07:19.645+08:00 [feishu] feishu[default]: bot open_id resolved: ou_79e386a69b8ee7726bca646be5fd2fae
+2026-03-09T16:07:19.649+08:00 [info]: [ 'event-dispatch is ready' ]
+2026-03-09T16:07:19.655+08:00 [feishu] feishu[default]: starting WebSocket connection...
+2026-03-09T16:07:19.658+08:00 [info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+2026-03-09T16:07:19.665+08:00 [feishu] feishu[default]: WebSocket client started
+2026-03-09T16:07:19.972+08:00 [info]: [ '[ws]', 'ws client ready' ]
+2026-03-09T16:07:22.895+08:00 [ws] webchat connected conn=6c3ba48c-935d-432b-91df-31352b975193 remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T16:07:50.101+08:00 [ws] ⇄ res ✓ config.schema 1503ms conn=6c3ba48c…5193 id=76aa1ff7…3822
+2026-03-09T16:07:50.152+08:00 [ws] ⇄ res ✓ channels.status 1559ms conn=6c3ba48c…5193 id=8996effa…2fcc
+2026-03-09T16:07:50.210+08:00 [ws] webchat disconnected code=1001 reason=n/a conn=6c3ba48c-935d-432b-91df-31352b975193
+2026-03-09T16:07:50.467+08:00 [ws] webchat connected conn=b53a8356-2109-43b3-8dfe-926806c4fcab remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T16:46:08.714+08:00 [error]: [
+  [
+    {
+      message: 'Request failed with status code 400',
+      config: [Object],
+      request: [Object],
+      response: [Object]
+    },
+    {
+      code: 99991672,
+      msg: 'Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant',
+      error: [Object],
+      message: 'Refer to the documentation to fix the error: https://open.feishu.cn/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-fix-the-99991672-error',
+      log_id: '202603091646083562F3883A31E806B7CB',
+      troubleshooter: '排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=202603091646083562F3883A31E806B7CB&code=99991672&method_id=6925375841992245275',
+      permission_violations: [Array]
+    }
+  ]
+]
+2026-03-09T16:46:08.718+08:00 [feishu] ignoring stale permission scope error: Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant
+2026-03-09T16:46:08.720+08:00 [feishu] feishu[default]: received message from ou_3420a21a4fd519ff03587b31d71465e5 in oc_2902f7ed569152092ba3e9c0e0437b1b (group)
+2026-03-09T16:46:08.724+08:00 [feishu] feishu[default]: group session scope=group, peer=oc_2902f7ed569152092ba3e9c0e0437b1b
+2026-03-09T16:46:08.728+08:00 [feishu] feishu[default]: Feishu[default] message in group oc_2902f7ed569152092ba3e9c0e0437b1b: 你试谁
+2026-03-09T16:46:08.734+08:00 [feishu] feishu[default]: dispatching to agent (session=agent:main:feishu:group:oc_2902f7ed569152092ba3e9c0e0437b1b)
+2026-03-09T16:46:12.998+08:00 [feishu] feishu[default]: dispatch complete (queuedFinal=true, replies=1)
+2026-03-09T16:50:18.026+08:00 [error]: [
+  [
+    {
+      message: 'Request failed with status code 400',
+      config: [Object],
+      request: [Object],
+      response: [Object]
+    },
+    {
+      code: 99991672,
+      msg: 'Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant',
+      error: [Object],
+      troubleshooter: '排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=2026030916501867D4B9056EF9E907679A&code=99991672&method_id=6925375841992245275',
+      permission_violations: [Array],
+      message: 'Refer to the documentation to fix the error: https://open.feishu.cn/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-fix-the-99991672-error',
+      log_id: '2026030916501867D4B9056EF9E907679A'
+    }
+  ]
+]
+2026-03-09T16:50:18.031+08:00 [feishu] ignoring stale permission scope error: Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant
+2026-03-09T16:50:18.033+08:00 [feishu] feishu[default]: received message from ou_3420a21a4fd519ff03587b31d71465e5 in oc_2902f7ed569152092ba3e9c0e0437b1b (group)
+2026-03-09T16:50:18.036+08:00 [feishu] feishu[default]: message in group oc_2902f7ed569152092ba3e9c0e0437b1b did not mention bot
+2026-03-09T16:50:38.203+08:00 [error]: [
+  [
+    {
+      message: 'Request failed with status code 400',
+      config: [Object],
+      request: [Object],
+      response: [Object]
+    },
+    {
+      code: 99991672,
+      msg: 'Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant',
+      error: [Object],
+      troubleshooter: '排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=20260309165038AA683B6FFA33B3A56586&code=99991672&method_id=6925375841992245275',
+      permission_violations: [Array],
+      message: 'Refer to the documentation to fix the error: https://open.feishu.cn/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-fix-the-99991672-error',
+      log_id: '20260309165038AA683B6FFA33B3A56586'
+    }
+  ]
+]
+2026-03-09T16:50:38.208+08:00 [feishu] ignoring stale permission scope error: Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant
+2026-03-09T16:50:38.210+08:00 [feishu] feishu[default]: received message from ou_3420a21a4fd519ff03587b31d71465e5 in oc_2902f7ed569152092ba3e9c0e0437b1b (group)
+2026-03-09T16:50:38.213+08:00 [feishu] feishu[default]: group session scope=group, peer=oc_2902f7ed569152092ba3e9c0e0437b1b
+2026-03-09T16:50:38.216+08:00 [feishu] feishu[default]: Feishu[default] message in group oc_2902f7ed569152092ba3e9c0e0437b1b: 你宿主电脑主机名称
+2026-03-09T16:50:38.222+08:00 [feishu] feishu[default]: dispatching to agent (session=agent:main:feishu:group:oc_2902f7ed569152092ba3e9c0e0437b1b)
+2026-03-09T16:50:53.734+08:00 [feishu] feishu[default]: dispatch complete (queuedFinal=true, replies=1)
+2026-03-09T16:52:59.083+08:00 [error]: [
+  [
+    {
+      message: 'Request failed with status code 400',
+      config: [Object],
+      request: [Object],
+      response: [Object]
+    },
+    {
+      code: 99991672,
+      msg: 'Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant',
+      error: [Object],
+      message: 'Refer to the documentation to fix the error: https://open.feishu.cn/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-fix-the-99991672-error',
+      log_id: '20260309165259D97440673EEEE60813A1',
+      troubleshooter: '排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=20260309165259D97440673EEEE60813A1&code=99991672&method_id=6925375841992245275',
+      permission_violations: [Array]
+    }
+  ]
+]
+2026-03-09T16:52:59.086+08:00 [feishu] ignoring stale permission scope error: Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant
+2026-03-09T16:52:59.089+08:00 [feishu] feishu[default]: received message from ou_3420a21a4fd519ff03587b31d71465e5 in oc_2902f7ed569152092ba3e9c0e0437b1b (group)
+2026-03-09T16:52:59.091+08:00 [feishu] feishu[default]: group session scope=group, peer=oc_2902f7ed569152092ba3e9c0e0437b1b
+2026-03-09T16:52:59.093+08:00 [feishu] feishu[default]: Feishu[default] message in group oc_2902f7ed569152092ba3e9c0e0437b1b: 明天天气怎么样
+2026-03-09T16:52:59.096+08:00 [feishu] feishu[default]: dispatching to agent (session=agent:main:feishu:group:oc_2902f7ed569152092ba3e9c0e0437b1b)
+2026-03-09T16:53:03.403+08:00 [feishu] feishu[default]: dispatch complete (queuedFinal=true, replies=1)
+2026-03-09T16:53:30.643+08:00 [error]: [
+  [
+    {
+      message: 'Request failed with status code 400',
+      config: [Object],
+      request: [Object],
+      response: [Object]
+    },
+    {
+      code: 99991672,
+      msg: 'Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant',
+      error: [Object],
+      message: 'Refer to the documentation to fix the error: https://open.feishu.cn/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-fix-the-99991672-error',
+      log_id: '2026030916533027912D717C13E1832490',
+      troubleshooter: '排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=2026030916533027912D717C13E1832490&code=99991672&method_id=6925375841992245275',
+      permission_violations: [Array]
+    }
+  ]
+]
+2026-03-09T16:53:30.647+08:00 [feishu] ignoring stale permission scope error: Access denied. One of the following scopes is required: [contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app].应用尚未开通所需的应用身份权限：[contact:contact.base:readonly, contact:contact:access_as_app, contact:contact:readonly, contact:contact:readonly_as_app]，点击链接申请并开通任一权限即可：https://open.feishu.cn/app/cli_a924c034e03adcb2/auth?q=contact:contact.base:readonly,contact:contact:access_as_app,contact:contact:readonly,contact:contact:readonly_as_app&op_from=openapi&token_type=tenant
+2026-03-09T16:53:30.649+08:00 [feishu] feishu[default]: received message from ou_3420a21a4fd519ff03587b31d71465e5 in oc_2902f7ed569152092ba3e9c0e0437b1b (group)
+2026-03-09T16:53:30.651+08:00 [feishu] feishu[default]: group session scope=group, peer=oc_2902f7ed569152092ba3e9c0e0437b1b
+2026-03-09T16:53:30.653+08:00 [feishu] feishu[default]: Feishu[default] message in group oc_2902f7ed569152092ba3e9c0e0437b1b: 苏州
+2026-03-09T16:53:30.656+08:00 [feishu] feishu[default]: dispatching to agent (session=agent:main:feishu:group:oc_2902f7ed569152092ba3e9c0e0437b1b)
+2026-03-09T16:53:53.535+08:00 [feishu] feishu[default]: dispatch complete (queuedFinal=true, replies=1)
+2026-03-09T17:10:12.119+08:00 [ws] ⇄ res ✓ config.get 72ms conn=b53a8356…fcab id=ea224145…8a9b
+2026-03-09T17:10:13.493+08:00 [ws] webchat disconnected code=1001 reason=n/a conn=b53a8356-2109-43b3-8dfe-926806c4fcab
+2026-03-09T17:10:13.772+08:00 [ws] webchat connected conn=44452edf-5831-49a5-a329-073262c8e1a3 remote=127.0.0.1 client=openclaw-control-ui webchat v2026.3.7
+2026-03-09T17:10:18.828+08:00 [ws] ⇄ res ✓ config.get 56ms conn=44452edf…e1a3 id=3c268b46…30a7
+2026-03-09T17:10:43.145+08:00 [ws] ⇄ res ✓ skills.status 240ms conn=44452edf…e1a3 id=233ad9c8…a0ef
+2026-03-09T17:17:18.573+08:00 [ws] ⇄ res ✓ config.get 63ms conn=44452edf…e1a3 id=368a3a03…261e
+2026-03-09T17:38:32.224+08:00 [gateway] signal SIGTERM received
+2026-03-09T17:38:32.227+08:00 [gateway] received SIGTERM; shutting down
+2026-03-09T17:38:32.271+08:00 [feishu] feishu[default]: abort signal received, stopping
+2026-03-09T17:38:32.274+08:00 [gmail-watcher] gmail watcher stopped
+2026-03-09T17:38:32.281+08:00 [ws] webchat disconnected code=1012 reason=service restart conn=44452edf-5831-49a5-a329-073262c8e1a3
+2026-03-10T09:07:08.611+08:00 [gateway] feishu_doc: Registered feishu_doc, feishu_app_scopes
+2026-03-10T09:07:08.614+08:00 [gateway] feishu_chat: Registered feishu_chat tool
+2026-03-10T09:07:08.616+08:00 [gateway] feishu_wiki: Registered feishu_wiki tool
+2026-03-10T09:07:08.619+08:00 [gateway] feishu_drive: Registered feishu_drive tool
+2026-03-10T09:07:08.622+08:00 [gateway] feishu_bitable: Registered bitable tools
+2026-03-10T09:07:08.651+08:00 [canvas] host mounted at http://127.0.0.1:18789/__openclaw__/canvas/ (root /Users/chenzhijie/.openclaw/canvas)
+2026-03-10T09:07:08.760+08:00 [heartbeat] started
+2026-03-10T09:07:08.763+08:00 [health-monitor] started (interval: 300s, startup-grace: 60s, channel-connect-grace: 120s)
+2026-03-10T09:07:08.768+08:00 [gateway] agent model: claude-opus-4-5/claude-opus-4.5
+2026-03-10T09:07:08.770+08:00 [gateway] listening on ws://127.0.0.1:18789, ws://[::1]:18789 (PID 631)
+2026-03-10T09:07:08.774+08:00 [gateway] log file: /tmp/openclaw/openclaw-2026-03-10.log
+2026-03-10T09:07:08.793+08:00 [info]: [ 'client ready' ]
+2026-03-10T09:07:08.946+08:00 [browser/server] Browser control listening on http://127.0.0.1:18791/ (auth=token)
+2026-03-10T09:07:09.501+08:00 [hooks:loader] Registered hook: boot-md -> gateway:startup
+2026-03-10T09:07:09.519+08:00 [hooks:loader] Registered hook: bootstrap-extra-files -> agent:bootstrap
+2026-03-10T09:07:09.543+08:00 [hooks:loader] Registered hook: command-logger -> command
+2026-03-10T09:07:09.557+08:00 [hooks:loader] Registered hook: session-memory -> command:new, command:reset
+2026-03-10T09:07:09.560+08:00 [hooks] loaded 4 internal hook handlers
+2026-03-10T09:07:09.573+08:00 [feishu] starting feishu[default] (mode: websocket)
+2026-03-10T09:07:09.889+08:00 [feishu] feishu[default]: bot open_id resolved: ou_79e386a69b8ee7726bca646be5fd2fae
+2026-03-10T09:07:09.893+08:00 [feishu] feishu[default]: dedup warmup loaded 5 entries from disk
+2026-03-10T09:07:09.895+08:00 [info]: [ 'event-dispatch is ready' ]
+2026-03-10T09:07:09.899+08:00 [feishu] feishu[default]: starting WebSocket connection...
+2026-03-10T09:07:09.901+08:00 [info]: [
+  '[ws]',
+  'receive events or callbacks through persistent connection only available in self-build & Feishu app, Configured in:\n' +
+    '        Developer Console(开发者后台) \n' +
+    '          ->\n' +
+    '        Events and Callbacks(事件与回调)\n' +
+    '          -> \n' +
+    '        Mode of event/callback subscription(订阅方式)\n' +
+    '          -> \n' +
+    '        Receive events/callbacks through persistent connection(使用 长连接 接收事件/回调)'
+]
+2026-03-10T09:07:09.906+08:00 [feishu] feishu[default]: WebSocket client started
+2026-03-10T09:07:10.181+08:00 [info]: [ '[ws]', 'ws client ready' ]

@@ -1,0 +1,58 @@
+2026-03-09T15:20:37.048+08:00 [gateway] [plugins] plugins.allow is empty; discovered non-bundled plugins may auto-load: feishu (/Users/chenzhijie/.openclaw/extensions/feishu/index.ts). Set plugins.allow to explicit trusted ids.
+2026-03-09T15:21:11.950+08:00 [bonjour] gateway name conflict resolved; newName="MacBook Pro (OpenClaw) (2)"
+2026-03-09T15:21:11.957+08:00 [bonjour] gateway hostname conflict resolved; newHostname="openclaw-(2)"
+2026-03-09T15:22:05.689+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T15:22:05.694+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:00:28.560+08:00 [reload] config change requires gateway restart (channels)
+2026-03-09T16:00:30.820+08:00 [gateway] full process restart failed (Bootstrap failed: 5: Input/output error Try re-running the command as root for richer errors.); falling back to in-process restart
+2026-03-09T16:00:33.008+08:00 [bonjour] gateway name conflict resolved; newName="MacBook Pro (OpenClaw) (2)"
+2026-03-09T16:00:33.013+08:00 [bonjour] gateway hostname conflict resolved; newHostname="openclaw-(2)"
+2026-03-09T16:00:38.652+08:00 [gateway] [plugins] plugins.allow is empty; discovered non-bundled plugins may auto-load: feishu (/Users/chenzhijie/.openclaw/extensions/feishu/index.ts). Set plugins.allow to explicit trusted ids.
+2026-03-09T16:00:46.504+08:00 [bonjour] gateway name conflict resolved; newName="MacBook Pro (OpenClaw) (2)"
+2026-03-09T16:00:46.509+08:00 [bonjour] gateway hostname conflict resolved; newHostname="openclaw-(2)"
+2026-03-09T16:02:32.354+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:02:32.356+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:02:32.555+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:02:32.557+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:02:32.676+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T16:02:32.704+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T16:02:43.573+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:07:12.647+08:00 [gateway] [plugins] plugins.allow is empty; discovered non-bundled plugins may auto-load: feishu (/Users/chenzhijie/.openclaw/extensions/feishu/index.ts). Set plugins.allow to explicit trusted ids.
+2026-03-09T16:07:20.378+08:00 [bonjour] gateway name conflict resolved; newName="MacBook Pro (OpenClaw) (2)"
+2026-03-09T16:07:20.383+08:00 [bonjour] gateway hostname conflict resolved; newHostname="openclaw-(2)"
+2026-03-09T16:46:08.906+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:46:08.908+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:46:09.087+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:46:09.088+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:46:09.242+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T16:46:09.292+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, cron, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T16:46:12.448+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:50:38.362+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:50:38.364+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:50:38.501+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T16:50:38.510+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, cron, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T16:50:38.552+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:50:52.672+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:52:59.188+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:52:59.190+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:52:59.280+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T16:52:59.286+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, cron, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T16:52:59.313+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:53:02.802+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:53:30.744+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:53:30.746+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T16:53:30.832+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T16:53:30.838+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, cron, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T16:53:30.864+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T16:53:52.956+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T17:10:43.041+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T17:10:43.064+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T17:17:50.175+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T17:17:50.177+08:00 [skills] Skipping skill path that resolves outside its configured root.
+2026-03-09T17:17:50.299+08:00 [agent/embedded] low context window: claude-opus-4-5/claude-opus-4.5 ctx=16000 (warn<32000) source=modelsConfig
+2026-03-09T17:17:50.309+08:00 [tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries won't match any tool unless the plugin is enabled.
+2026-03-09T17:17:50.346+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-09T17:18:24.940+08:00 [compaction-safeguard] Compaction safeguard: cancelling compaction with no real conversation messages to summarize.
+2026-03-10T09:06:29.933+08:00 [gateway] [plugins] plugins.allow is empty; discovered non-bundled plugins may auto-load: feishu (/Users/chenzhijie/.openclaw/extensions/feishu/index.ts). Set plugins.allow to explicit trusted ids.
+2026-03-10T09:07:11.287+08:00 [bonjour] gateway name conflict resolved; newName="MacBook Pro (OpenClaw) (2)"
+2026-03-10T09:07:11.291+08:00 [bonjour] gateway hostname conflict resolved; newHostname="openclaw-(2)"
